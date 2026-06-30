@@ -1,0 +1,245 @@
+// Version: 4.0.0
+type AccessControlState__836714403 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__222667396<Principal, UserRole__686137147>
+  };
+type CalendarEvent__547158079 =
+  {
+    createdAt : Time__688418391;
+    description : Text;
+    endDate : Time__688418391;
+    eventType : Text;
+    id : Nat;
+    memberIds : [Nat];
+    startDate : Time__688418391;
+    title : Text
+  };
+type CalendarEvent__740917318 =
+  {
+    createdAt : Time__688418391;
+    description : Text;
+    endDate : Time__688418391;
+    eventType : Text;
+    id : Nat;
+    memberIds : [Nat];
+    startDate : Time__688418391;
+    title : Text
+  };
+type Chore__771830246 =
+  {
+    assignedTo : ?Nat;
+    createdAt : Time__688418391;
+    description : Text;
+    dueDate : Time__688418391;
+    id : Nat;
+    isCompleted : Bool;
+    recurrence : Text;
+    title : Text
+  };
+type Chore__878618083 =
+  {
+    assignedTo : ?Nat;
+    createdAt : Time__688418391;
+    description : Text;
+    dueDate : Time__688418391;
+    id : Nat;
+    isCompleted : Bool;
+    recurrence : Text;
+    title : Text
+  };
+type Data__80296667<K, V> =
+  {var count : Nat__1040412405; kvs : [var ?(K, V)]};
+type FamilyData__136869971 =
+  {
+    var calendarEvents : Map__222667396<Nat, CalendarEvent__740917318>;
+    var chores : Map__222667396<Nat, Chore__771830246>;
+    var family : Family__662038081;
+    var familyMembers : Map__222667396<Nat, FamilyMember__410392939>;
+    var mealAttendance : Map__222667396<Text, MealAttendance__506445945>;
+    var mealOptions : Map__222667396<Nat, MealOption__623373513>;
+    var moodEntries : Map__222667396<Nat, MoodEntry__69853156>;
+    var nextChoreId : Nat;
+    var nextEventId : Nat;
+    var nextMealId : Nat;
+    var nextMemberId : Nat;
+    var nextMoodId : Nat;
+    var nextShoppingId : Nat;
+    var shoppingItems : Map__222667396<Nat, ShoppingItem__130214270>
+  };
+type FamilyData__308670934 =
+  {
+    var calendarEvents : Map__222667396<Nat, CalendarEvent__547158079>;
+    var chores : Map__222667396<Nat, Chore__878618083>;
+    var family : Family__470357453;
+    var familyMembers : Map__222667396<Nat, FamilyMember__948501408>;
+    var mealAttendance : Map__222667396<Text, MealAttendance__246912546>;
+    var mealOptions : Map__222667396<Nat, MealOption__377607301>;
+    var moodEntries : Map__222667396<Nat, MoodEntry__231345323>;
+    var nextChoreId : Nat;
+    var nextEventId : Nat;
+    var nextMealId : Nat;
+    var nextMemberId : Nat;
+    var nextMoodId : Nat;
+    var nextShoppingId : Nat;
+    var shoppingItems : Map__222667396<Nat, ShoppingItem__367763450>
+  };
+type FamilyMember__410392939 =
+  {
+    avatarEmoji : Text;
+    color : Text;
+    createdAt : Time__688418391;
+    familyId : Nat;
+    id : Nat;
+    inviteCode : ?Text;
+    isLinked : Bool;
+    name : Text;
+    principal : ?Principal;
+    role : Text
+  };
+type FamilyMember__948501408 =
+  {
+    avatarEmoji : Text;
+    color : Text;
+    createdAt : Time__688418391;
+    familyId : Nat;
+    id : Nat;
+    inviteCode : ?Text;
+    isLinked : Bool;
+    name : Text;
+    principal : ?Principal;
+    role : Text
+  };
+type Family__470357453 =
+  {
+    adminPrincipal : Principal;
+    createdAt : Time__688418391;
+    id : Nat;
+    name : Text
+  };
+type Family__662038081 =
+  {
+    adminPrincipal : Principal;
+    createdAt : Time__688418391;
+    id : Nat;
+    name : Text
+  };
+type Int__616954475 = Int;
+type Int__837511138 = Int__616954475;
+type Internal__41346355<K, V> =
+  {children : [var ?Node__1000929467<K, V>]; data : Data__80296667<K, V>};
+type InviteCodeLink__1026984309 = {familyId : Nat; memberId : Nat};
+type InviteCodeLink__105749896 = {familyId : Nat; memberId : Nat};
+type Leaf__712614010<K, V> = {data : Data__80296667<K, V>};
+type Map__222667396<K, V> = Map__912772452<K, V>;
+type Map__709709801<K, V> =
+  {var root : Node__1000929467<K, V>; var size : Nat__1040412405};
+type Map__912772452<K, V> = Map__709709801<K, V>;
+type MealAttendance__246912546 =
+  {attending : Bool; date : Time__688418391; memberId : Nat};
+type MealAttendance__506445945 =
+  {attending : Bool; date : Time__688418391; memberId : Nat};
+type MealOption__377607301 =
+  {
+    createdAt : Time__688418391;
+    description : Text;
+    id : Nat;
+    isSelected : Bool;
+    name : Text;
+    proposedBy : Nat;
+    scheduledDate : Time__688418391;
+    votes : [Nat]
+  };
+type MealOption__623373513 =
+  {
+    createdAt : Time__688418391;
+    description : Text;
+    id : Nat;
+    isSelected : Bool;
+    name : Text;
+    proposedBy : Nat;
+    scheduledDate : Time__688418391;
+    votes : [Nat]
+  };
+type MoodEntry__231345323 =
+  {
+    createdAt : Time__688418391;
+    date : Time__688418391;
+    id : Nat;
+    memberId : Nat;
+    mood : Text;
+    note : Text
+  };
+type MoodEntry__69853156 =
+  {
+    createdAt : Time__688418391;
+    date : Time__688418391;
+    id : Nat;
+    memberId : Nat;
+    mood : Text;
+    note : Text
+  };
+type Nat__1040412405 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Node__1000929467<K, V> =
+  {#internal : Internal__41346355<K, V>; #leaf : Leaf__712614010<K, V>};
+type PrincipalLink__271877585 = {familyId : Nat; memberId : Nat};
+type PrincipalLink__897153805 = {familyId : Nat; memberId : Nat};
+type ShoppingItem__130214270 =
+  {
+    addedBy : Nat;
+    category : Text;
+    createdAt : Time__688418391;
+    id : Nat;
+    isCompleted : Bool;
+    name : Text;
+    quantity : Text
+  };
+type ShoppingItem__367763450 =
+  {
+    addedBy : Nat;
+    category : Text;
+    createdAt : Time__688418391;
+    id : Nat;
+    isCompleted : Bool;
+    name : Text;
+    quantity : Text
+  };
+type Time__298180599 = Int__837511138;
+type Time__688418391 = Time__298180599;
+type UserRole__686137147 = {#admin; #guest; #user};
+{
+  "20250101_000000_Init" :
+    {} ->
+      {
+        accessControlState : AccessControlState__836714403;
+        families : Map__222667396<Nat, FamilyData__308670934>;
+        inviteCodes : Map__222667396<Text, InviteCodeLink__1026984309>;
+        var nextFamilyId : Nat;
+        principalToFamily :
+          Map__222667396<Principal, PrincipalLink__271877585>
+      }
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__222667396<Principal, UserRole__686137147>
+    };
+  stable families :
+    {
+      var root : Node__1000929467<Nat, FamilyData__136869971>;
+      var size : Nat__1040412405
+    };
+  stable inviteCodes :
+    {
+      var root : Node__1000929467<Text, InviteCodeLink__105749896>;
+      var size : Nat__1040412405
+    };
+  stable var nextFamilyId : Nat;
+  stable principalToFamily :
+    {
+      var root : Node__1000929467<Principal, PrincipalLink__897153805>;
+      var size : Nat__1040412405
+    }
+};
